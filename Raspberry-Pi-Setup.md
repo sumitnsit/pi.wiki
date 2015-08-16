@@ -1,4 +1,3 @@
-# Raspberry Pi
 ## Create SD card on Mac
 
 ```shell
